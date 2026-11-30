@@ -1,3 +1,11 @@
+:root {
+  --brand: #087F8C;
+  --brand-dark: #0D9488;
+  --white: #ffffff;
+  --header-height: 80px;
+  --page-width: 1150px;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,28 +18,30 @@ body {
     background-color: #fff;
 }
 
-/* Header */
-:root {
-  --brand: #087F8C;
-  --brand-dark: #0D9488;
-  --white: #ffffff;
-  --header-height: 80px;
+/* ===== One shared width for header, content and footer ===== */
+.header-inner,
+.hero-content,
+.container-infor,
+.partnership-content,
+.footer-container,
+.bottom {
+    width: 90%;
+    max-width: var(--page-width);
+    margin-left: auto;
+    margin-right: auto;
 }
 
+/* Header */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 100;
   background: var(--white);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  
 }
 
 .header-inner {
-  max-width: 1200px;
   height: var(--header-height);
-  margin: 0 auto;
-  padding: 0 var(--page-padding);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -126,7 +136,7 @@ body {
     flex-direction: column;
     align-items: flex-start;
     gap: 0;
-    padding: 8px var(--page-padding) 16px;
+    padding: 8px 5% 16px;
   }
 
   .main-nav li {
@@ -139,18 +149,12 @@ body {
   }
 }
 
-/* ah nis hero section2 */
+/* Hero section */
 
 .hero {
     width: 100%;
     background-color: #eafcfc;
     padding: 45px 0;
-}
-
-.hero-content {
-    width: 80%;
-    max-width: 1100px;
-    margin: auto;
 }
 
 .title {
@@ -170,7 +174,7 @@ body {
     color: #888;
 }
 
-/* ah nis main body */
+/* Main body */
 
 .section1 {
     width: 100%;
@@ -178,14 +182,9 @@ body {
 }
 
 .container-infor {
-    width: 80%;
-    max-width: 1100px;
-    margin: auto;
-
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 35px;
-
     align-items: start;
 }
 
@@ -264,7 +263,6 @@ textarea:focus {
     margin-top: 7px;
 }
 
-
 .message {
     margin-top: 20px;
 }
@@ -323,7 +321,7 @@ textarea {
     padding: 25px;
 }
 
-.info-card h3 {
+.infor-card h3 {
     font-size: 16px;
     margin-bottom: 15px;
 }
@@ -359,18 +357,12 @@ textarea {
     line-height: 1.5;
 }
 
-
+/* Partnership */
 
 .partnership {
     width: 100%;
     background-color: #eafcfc;
     padding: 40px 0;
-}
-
-.partnership-content {
-    width: 80%;
-    max-width: 1100px;
-    margin: auto;
 }
 
 .partnership-content h2 {
@@ -384,64 +376,19 @@ textarea {
     line-height: 1.7;
 }
 
-@media (max-width: 768px) {
+/* Footer */
 
-    .hero-content,
-    .container-infor,
-    .partnership-content {
-        width: 90%;
-    }
-
-    .hero h1 {
-        font-size: 23px;
-    }
-
-    .container-infor {
-        grid-template-columns: 1fr;
-    }
-
-    .infor-card {
-        width: 100%;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .buttons button {
-        width: 50%;
-    }
-
-    .hero h1 {
-        font-size: 20px;
-    }
-}
-
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 .footer {
     background-color: #15988e;
     color: white;
     font-family: 'Inter', sans-serif;
-    padding: 25px 20px 15px;
+    padding: 25px 0 15px;
 }
 
 .footer-container {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr 1fr;
     gap: 30px;
-    max-width: 1200px;
-    margin: auto;
-}
-
-.footer {
-    padding: 25px 9% 15px;
 }
 
 .logo-text img {
@@ -472,8 +419,7 @@ textarea {
 }
 
 .bottom {
-    max-width: 1200px;
-    margin: 20px auto 0;
+    margin-top: 20px;
     padding-top: 15px;
     border-top: 1px solid rgba(255, 255, 255, 0.4);
 }
@@ -483,19 +429,42 @@ textarea {
     line-height: 18px;
 }
 
+/* Responsive */
 
 @media (max-width: 768px) {
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .container-infor {
+        grid-template-columns: 1fr;
+    }
+
+    .infor-card {
+        width: 100%;
+    }
+
     .footer-container {
         grid-template-columns: 1fr;
         gap: 25px;
     }
 
-    .footer {
-        padding: 25px 7% 20px;
-    }
-
     .explore,
     .project {
         margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons button {
+        width: 50%;
+    }
+
+    .hero h1 {
+        font-size: 20px;
     }
 }
