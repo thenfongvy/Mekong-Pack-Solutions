@@ -1,3 +1,4 @@
+
 :root {
   --brand: #087F8C;
   --brand-dark: #0D9488;
@@ -24,8 +25,7 @@ body {
 .container,
 .footer-container,
 .bottom {
-    width: 90%;
-    max-width: var(--page-width);
+    width: 1150px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -148,52 +148,59 @@ body {
 }
 
 .hero-image img {
-    width: 100%;
+    width: 535px;
     height: 300px;
     object-fit: cover;
     border-radius: 12px;
     display: block;
 }
 
-.section-Text{
+.section-Text {
     padding: 55px 0 65px;
     background-color: #fff;
 }
-.section-Text h2{
+
+.section-Text h2 {
     color: #159e96;
     font-size: 27px;
     margin-bottom: 15px;
 }
-.section-text{
+
+.section-text {
     color: #888;
     font-size: 13px;
     line-height: 1.6;
     margin-bottom: 25px;
 }
-.cards{
+
+.cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
-.card{
+
+.card {
     background-color: #edffff;
     padding: 22px;
     border-radius: 12px;
 }
-.card h3{
+
+.card h3 {
     font-size: 17px;
     margin-bottom: 15px;
 }
-.card p{
+
+.card p {
     color: #777;
     font-size: 12px;
     line-height: 1.6;
 }
 
-.customers{
+.customers {
     background-color: #91f0df;
     padding: 55px 0 65px;
 }
+
 .customers h2 {
     font-size: 27px;
     margin-bottom: 25px;
@@ -215,7 +222,6 @@ body {
     font-size: 13px;
     line-height: 1.6;
 }
-
 
 .contact {
     background-color: #cbf4f4;
@@ -299,75 +305,4 @@ body {
 .bottom p {
   font-size: 12px;
   line-height: 18px;
-}
-
-/* ===== Responsive ===== */
-@media (max-width: 768px) {
-  .nav-toggle {
-    display: block;
-  }
-
-  .main-nav {
-    position: absolute;
-    top: var(--header-height);
-    left: 0;
-    right: 0;
-    background: var(--white);
-    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.08);
-    display: none;
-  }
-
-  .main-nav.open {
-    display: block;
-  }
-
-  .main-nav ul {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    padding: 8px 5% 16px;
-  }
-
-  .main-nav li {
-    width: 100%;
-  }
-
-  .main-nav a {
-    display: block;
-    padding: 14px 0;
-  }
-
-  .hero-container {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .hero-content h1 {
-    font-size: 30px;
-  }
-
-  .hero-image img {
-    height: 230px;
-  }
-
-  .cards,
-  .customer-cards {
-    grid-template-columns: 1fr;
-  }
-
-  .section-Text h2,
-  .customers h2,
-  .contact h2 {
-    font-size: 23px;
-  }
-
-  .footer-container {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .explore,
-  .project {
-    margin-top: 0;
-  }
 }

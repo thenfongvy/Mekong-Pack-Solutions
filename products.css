@@ -161,19 +161,6 @@ body {
     margin-bottom: 0;
 }
 
-/* Responsive design */
-@media (max-width: 600px) {
-    .details {
-        margin: 0 15px;
-    }
-
-    .detail-row {
-        grid-template-columns: 1fr;
-        gap: 5px;
-        margin-bottom: 15px;
-    }
-}
-
 /* section 5 */
 
 .cnt1 {
