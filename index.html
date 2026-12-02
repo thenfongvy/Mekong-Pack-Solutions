@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-
     <!-- header -->
 
     <header class="site-header">
@@ -35,10 +34,10 @@
 
         <nav class="main-nav" id="main-nav">
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="#home-page">Home</a></li>
+            <li><a href="#about-page">About</a></li>
+            <li><a href="#products-page">Products</a></li>
+            <li><a href="#contact-page">Contact us</a></li>
           </ul>
         </nav>
       </div>
@@ -76,7 +75,6 @@
     <!-- main body -->
 
     <main>
-
       <section id="home-page">
         <div class="category">
           <div class="category-title">
@@ -183,7 +181,7 @@
       </section>
 
       <!-- about page -->
-      <section id="about-contain">
+      <section id="about-page">
         <div class="section-Text">
           <div class="container">
             <h2>A clear approach to packaging</h2>
@@ -272,8 +270,8 @@
       </section>
 
       <!-- products page -->
-      <section>
-        <div id="sect2">
+      <section id="products-page">
+        <div class="sect2">
           <h2 class="sect2-title">Browse by category</h2>
           <div class="sect2-btn">
             <a href="#" class="sect2-btn-small">Ask about this product</a>
@@ -365,118 +363,120 @@
       </section>
 
       <!-- contact page -->
-      <section id="section1">
-        <div class="container-infor">
-          <div class="form-container">
-            <h2>Send an enquiry</h2>
+      <section id="contact-page">
+        <div class="section1">
+          <div class="container-infor">
+            <div class="form-container">
+              <h2>Send an enquiry</h2>
 
-            <p class="text2">Fields marked *required* must be completed.</p>
+              <p class="text2">Fields marked *required* must be completed.</p>
 
-            <form>
-              <label>Enquiry type (required)</label>
+              <form>
+                <label>Enquiry type (required)</label>
 
-              <div class="buttons">
-                <button type="button" class="product">Product enquiry</button>
-                <button type="button">Partnership</button>
-              </div>
-
-              <div class="grid">
-                <div class="box-line">
-                  <label>Full name (required)</label>
-                  <input type="text" placeholder="Enter your full name" />
-                  <small>How should we address you?</small>
+                <div class="buttons">
+                  <button type="button" class="product">Product enquiry</button>
+                  <button type="button">Partnership</button>
                 </div>
 
-                <div class="box-line">
-                  <label>Email (required)</label>
-                  <input type="email" placeholder="Enter your email" />
-                  <small>Use an address we can reply to.</small>
+                <div class="grid">
+                  <div class="box-line">
+                    <label>Full name (required)</label>
+                    <input type="text" placeholder="Enter your full name" />
+                    <small>How should we address you?</small>
+                  </div>
+
+                  <div class="box-line">
+                    <label>Email (required)</label>
+                    <input type="email" placeholder="Enter your email" />
+                    <small>Use an address we can reply to.</small>
+                  </div>
+
+                  <div class="box-line">
+                    <label>Company / organization</label>
+                    <input type="text" placeholder="Enter company name" />
+                    <small>Optional for retail enquiries.</small>
+                  </div>
+
+                  <div class="box-line">
+                    <label>Phone number</label>
+                    <input type="tel" placeholder="Enter phone number" />
+                    <small>Optional; include country code.</small>
+                  </div>
                 </div>
 
-                <div class="box-line">
-                  <label>Company / organization</label>
-                  <input type="text" placeholder="Enter company name" />
-                  <small>Optional for retail enquiries.</small>
+                <div class="message">
+                  <label>Message (required)</label>
+
+                  <textarea
+                    placeholder="Tell us what you need to pack, dimensions, quantity and intended use."
+                  ></textarea>
+
+                  <small>
+                    Do not include payment details or other sensitive
+                    information.
+                  </small>
                 </div>
 
-                <div class="box-line">
-                  <label>Phone number</label>
-                  <input type="tel" placeholder="Enter phone number" />
-                  <small>Optional; include country code.</small>
-                </div>
-              </div>
+                <p class="text3">
+                  For this classroom template, do not enter real personal
+                  information. Before launch, agree how enquiry data will be
+                  handled and add the approved privacy information.
+                </p>
 
-              <div class="message">
-                <label>Message (required)</label>
+                <button type="submit" class="submit-btn">Send enquiry</button>
 
-                <textarea
-                  placeholder="Tell us what you need to pack, dimensions, quantity and intended use."
-                ></textarea>
+                <p class="note">
+                  Design example only • No live submission is connected.
+                </p>
+              </form>
+            </div>
 
-                <small>
-                  Do not include payment details or other sensitive information.
-                </small>
-              </div>
+            <div class="infor-card">
+              <h3>Based in Phnom Penh</h3>
 
-              <p class="text3">
-                For this classroom template, do not enter real personal
-                information. Before launch, agree how enquiry data will be
-                handled and add the approved privacy information.
+              <p>
+                Mekong Pack Solutions<br />
+                Phnom Penh, Cambodia
               </p>
 
-              <button type="submit" class="submit-btn">Send enquiry</button>
-
-              <p class="note">
-                Design example only • No live submission is connected.
+              <h5>Contact details to add</h5>
+              <p>
+                [Verified business email]<br />
+                [Verified phone number]<br />
+                [Verified street address]<br />
+                [Confirmed opening hours]
               </p>
-            </form>
+
+              <h3>Help us understand your needs</h3>
+
+              <ul>
+                <li>Packaging category</li>
+                <li>Item dimensions and weight</li>
+                <li>Approximate quantity</li>
+                <li>Intended use or packing method</li>
+              </ul>
+
+              <small>
+                No map is shown until a verified location is supplied.
+              </small>
+            </div>
           </div>
+        </div>
 
-          <div class="infor-card">
-            <h3>Based in Phnom Penh</h3>
+        <div class="partnership">
+          <div class="partnership-content">
+            <h2>Interested in working together?</h2>
 
             <p>
-              Mekong Pack Solutions<br />
-              Phnom Penh, Cambodia
+              Suppliers and partners: introduce your organization, the packaging
+              you supply or the collaboration you propose. Select "Partnership"
+              in your enquiry and include the information needed to start a
+              useful conversation.
             </p>
-
-            <h5>Contact details to add</h5>
-            <p>
-              [Verified business email]<br />
-              [Verified phone number]<br />
-              [Verified street address]<br />
-              [Confirmed opening hours]
-            </p>
-
-            <h3>Help us understand your needs</h3>
-
-            <ul>
-              <li>Packaging category</li>
-              <li>Item dimensions and weight</li>
-              <li>Approximate quantity</li>
-              <li>Intended use or packing method</li>
-            </ul>
-
-            <small>
-              No map is shown until a verified location is supplied.
-            </small>
           </div>
         </div>
       </section>
-
-      <div class="partnership">
-        <div class="partnership-content">
-          <h2>Interested in working together?</h2>
-
-          <p>
-            Suppliers and partners: introduce your organization, the packaging
-            you supply or the collaboration you propose. Select "Partnership" in
-            your enquiry and include the information needed to start a useful
-            conversation.
-          </p>
-        </div>
-      </div>
-
     </main>
 
     <!-- footer -->

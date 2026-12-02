@@ -18,6 +18,10 @@ body {
   width: 100%;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* ===== One shared width for every section ===== */
 .header-inner,
 .hero-container,
@@ -513,8 +517,9 @@ body {
   background-color: #06776e;
 }
 
-/* ===== Products page ===== */
-#sect2 {
+/* products page */
+
+.sect2 {
   padding-top: 20px;
 }
 
@@ -613,6 +618,11 @@ body {
 }
 
 /* ===== Contact page ===== */
+
+#contact-page {
+  max-width: 100%;
+}
+
 .section1 {
   width: 100%;
   padding: 55px 0;
