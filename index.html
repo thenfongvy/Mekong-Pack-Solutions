@@ -273,11 +273,37 @@
       <section id="products-page">
         <div class="sect2">
           <h2 class="sect2-title">Browse by category</h2>
-          <div class="sect2-btn">
-            <a href="#" class="sect2-btn-small">Ask about this product</a>
-            <a href="#" class="sect2-btn-small">Ask about this product</a>
-            <a href="#" class="sect2-btn-small">Ask about this product</a>
-            <a href="#" class="sect2-btn-small">Ask about this product</a>
+          <!-- SEARCH -->
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search products..."
+              autocomplete="off"
+              aria-label="Search products"
+            />
+            <button
+              type="button"
+              id="searchClear"
+              class="search-clear"
+              aria-label="Clear search"
+            >
+              <i class="fa-solid fa-xmark"></i>
+          </button>
+          </div>
+
+          <!-- filter -->
+
+          <div class="filter-buttons">
+            <label for="all" class="filter-btn">All</label>
+            <label for="paper" class="filter-btn">Paper packaging</label>
+            <label for="plastic" class="filter-btn">Plastic packaging</label>
+            <label for="food" class="filter-btn">Food packaging</label>
+            <label for="protective" class="filter-btn"
+              >Protective packaging</label
+            >
+            <label for="custom" class="filter-btn">Custom packaging</label>
           </div>
         </div>
 
@@ -288,31 +314,133 @@
           <article class="product-card">
             <img src="/images/papperbag.png" alt="Paper bags" />
             <p class="type">Bags</p>
-            <h2>Paper Bags</h2>
+            <span><h2>Paper Bags</h2></span>
             <p class="description">For retail purchases and everyday carry.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/papperbag.png" alt="Paper bags" />
+            <p class="type">Bags</p>
+            <span><h2>Paper Bags</h2></span>
+            <p class="description">For retail purchases and everyday carry.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/papperbag.png" alt="Paper bags" />
+            <p class="type">Bags</p>
+            <span><h2>Paper Bags</h2></span>
+            <p class="description">For retail purchases and everyday carry.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/papperbag.png" alt="Paper bags" />
+            <p class="type">Bags</p>
+            <span><h2>Paper Bags</h2></span>
+            <p class="description">For retail purchases and everyday carry.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+        </div>
+
+        <div class="products-container">
+          <article class="product-card">
+            <img src="/images/cardboard.png" alt="Cardboard boxes" />
+            <p class="type">Boxes</p>
+            <span><h2>Cardboard boxes</h2></span>
+            <p class="description">For packing, storage and dispatch.</p>
             <a href="#" class="btn">Ask about this product</a>
           </article>
 
           <article class="product-card">
             <img src="/images/cardboard.png" alt="Cardboard boxes" />
             <p class="type">Boxes</p>
-            <h2>Cardboard boxes</h2>
+            <span><h2>Cardboard boxes</h2></span>
             <p class="description">For packing, storage and dispatch.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/cardboard.png" alt="Cardboard boxes" />
+            <p class="type">Boxes</p>
+            <span><h2>Cardboard boxes</h2></span>
+            <p class="description">For packing, storage and dispatch.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/cardboard.png" alt="Cardboard boxes" />
+            <p class="type">Boxes</p>
+            <span><h2>Cardboard boxes</h2></span>
+            <p class="description">For packing, storage and dispatch.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+        </div>
+
+        <div class="products-container">
+          <article class="product-card">
+            <img src="/images/foodbox.png" alt="Food containers" />
+            <p class="type">Food</p>
+            <span><h2>Food Box</h2></span>
+            <p class="description">Discuss size and intended food use.</p>
             <a href="#" class="btn">Ask about this product</a>
           </article>
 
           <article class="product-card">
             <img src="/images/foodbox.png" alt="Food containers" />
             <p class="type">Food</p>
-            <h2>Food Box</h2>
+            <span><h2>Food Box</h2></span>
             <p class="description">Discuss size and intended food use.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/foodbox.png" alt="Food containers" />
+            <p class="type">Food</p>
+            <span><h2>Food Box</h2></span>
+            <p class="description">Discuss size and intended food use.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/foodbox.png" alt="Food containers" />
+            <p class="type">Food</p>
+            <span><h2>Food Box</h2></span>
+            <p class="description">Discuss size and intended food use.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+        </div>
+
+        <div class="products-container">
+          <article class="product-card">
+            <img src="/images/protectivebox.png" alt="Protective packaging" />
+            <p class="type">Protection</p>
+            <span><h2>Protective Box</h2></span>
+            <p class="description">For wrapping and separating items.</p>
             <a href="#" class="btn">Ask about this product</a>
           </article>
 
           <article class="product-card">
             <img src="/images/protectivebox.png" alt="Protective packaging" />
             <p class="type">Protection</p>
-            <h2>Protective Box</h2>
+            <span><h2>Protective Box</h2></span>
+            <p class="description">For wrapping and separating items.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/protectivebox.png" alt="Protective packaging" />
+            <p class="type">Protection</p>
+            <span><h2>Protective Box</h2></span>
+            <p class="description">For wrapping and separating items.</p>
+            <a href="#" class="btn">Ask about this product</a>
+          </article>
+
+          <article class="product-card">
+            <img src="/images/protectivebox.png" alt="Protective packaging" />
+            <p class="type">Protection</p>
+            <span><h2>Protective Box</h2></span>
             <p class="description">For wrapping and separating items.</p>
             <a href="#" class="btn">Ask about this product</a>
           </article>
@@ -510,31 +638,6 @@
     </footer>
 
     <!-- Hamburger menu script -->
-    <script>
-      const toggle = document.querySelector(".nav-toggle");
-      const nav = document.querySelector(".main-nav");
-
-      function closeMenu() {
-        nav.classList.remove("open");
-        toggle.classList.remove("active");
-        toggle.setAttribute("aria-expanded", "false");
-      }
-
-      toggle.addEventListener("click", () => {
-        const isOpen = nav.classList.toggle("open");
-        toggle.classList.toggle("active", isOpen);
-        toggle.setAttribute("aria-expanded", isOpen);
-      });
-
-      // Close the menu when a link is clicked
-      nav
-        .querySelectorAll("a")
-        .forEach((link) => link.addEventListener("click", closeMenu));
-
-      // Reset if the screen grows back to desktop size
-      window.addEventListener("resize", () => {
-        if (window.innerWidth > 768) closeMenu();
-      });
-    </script>
+    <script src="products.js"></script>
   </body>
 </html>
