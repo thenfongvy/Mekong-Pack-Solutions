@@ -11,26 +11,38 @@ function closeMenu() {
 toggle.addEventListener("click", () => {
   const isOpen = nav.classList.toggle("open");
   toggle.classList.toggle("active", isOpen);
-  toggle.setAttribute("aria-expanded", isOpen);
+  toggle.setAttribute("aria-expanded", String(isOpen));
 });
 
-// Close the menu when a link is clicked
-nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+nav.querySelectorAll("a").forEach((link) =>
+  link.addEventListener("click", closeMenu)
+);
 
-// Reset if the screen grows back to desktop size
 window.addEventListener("resize", () => {
   if (window.innerWidth > 768) closeMenu();
 });
 
-// ===== Search + Filter (Products page) =====
+// ===== Enquiry type buttons (contact form) =====
+const typeButtons = document.querySelectorAll(".buttons button");
+
+typeButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    typeButtons.forEach((b) => {
+      const selected = b === btn;
+      b.classList.toggle("product", selected);
+      b.setAttribute("aria-pressed", String(selected));
+    });
+  });
+});
+
+// ===== Search + filter (Products section) =====
 const searchInput = document.getElementById("searchInput");
 const searchBox = document.querySelector(".search-box");
 const clearBtn = document.getElementById("searchClear");
 const noResult = document.getElementById("noResult");
-const filterBtns = document.querySelectorAll(".filter-btn");
-const cards = document.querySelectorAll("#productGrid .product-card"); // Products page cards only
-
 const selectPrompt = document.getElementById("selectPrompt");
+const filterBtns = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll("#productGrid .product-card");
 
 let activeFilter = null; // nothing selected yet, so no products are shown
 
@@ -40,7 +52,7 @@ function applyFilters() {
 
   searchBox.classList.toggle("has-text", searchInput.value.length > 0);
 
-  // No filter selected yet: hide every product and show the prompt
+  // No category chosen yet: hide everything and show the prompt
   if (activeFilter === null) {
     cards.forEach((card) => card.classList.add("is-hidden"));
     selectPrompt.classList.add("show");
@@ -51,15 +63,11 @@ function applyFilters() {
   selectPrompt.classList.remove("show");
 
   cards.forEach((card) => {
-    // search only the product text, not the "Ask about this product" button
-    const text = card
-      .querySelectorAll(".type, h2, .description")
-      .length
-      ? [...card.querySelectorAll(".type, h2, .description")]
-          .map((el) => el.textContent)
-          .join(" ")
-          .toLowerCase()
-      : "";
+    // search only the product text, not the button
+    const text = [...card.querySelectorAll(".type, h2, .description")]
+      .map((el) => el.textContent)
+      .join(" ")
+      .toLowerCase();
 
     const matchCategory =
       activeFilter === "all" || card.dataset.category === activeFilter;
@@ -73,8 +81,6 @@ function applyFilters() {
   noResult.classList.toggle("show", visibleCount === 0);
 }
 
-searchInput.addEventListener("input", applyFilters);
-
 filterBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
     activeFilter = btn.dataset.filter;
@@ -83,15 +89,20 @@ filterBtns.forEach((btn) => {
   });
 });
 
+searchInput.addEventListener("input", applyFilters);
+
 clearBtn.addEventListener("click", () => {
   searchInput.value = "";
   applyFilters();
   searchInput.focus();
 });
 
-// Press "/" to focus the search box, Esc to clear it
+// "/" focuses the search box, Esc clears it
 document.addEventListener("keydown", (e) => {
-  if (e.key === "/" && document.activeElement !== searchInput) {
+  const tag = document.activeElement.tagName;
+  const typing = tag === "INPUT" || tag === "TEXTAREA";
+
+  if (e.key === "/" && !typing) {
     e.preventDefault();
     searchInput.focus();
   }

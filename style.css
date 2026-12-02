@@ -721,6 +721,33 @@ html {
   background-color: #06776e;
 }
 
+.select-prompt {
+  display: none;
+  width: 90%;
+  max-width: var(--page-width);
+  margin: 30px auto;
+  text-align: center;
+  color: #888;
+  font-size: 16px;
+}
+
+.select-prompt.show {
+  display: block;
+}
+
+/* spacing under the prompt / no-result messages */
+.select-prompt,
+.no-result {
+  margin-bottom: 40px;
+}
+
+/* keyboard focus on filter buttons */
+.filter-btn:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+
 /* ===== Contact page ===== */
 
 #contact-page {
